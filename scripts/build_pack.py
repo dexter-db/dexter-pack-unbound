@@ -912,7 +912,7 @@ for m_id, who in sorted(learn.items()):
 files = collections.OrderedDict()
 # ---- NPCs: where TMs, HMs, Mega Stones and Z-Crystals are, gift and static Pokémon, trades, the Game Corner.
 # From the community's Location Guide (sources/location-guide/tabs.json: five tabs of the sheet, cell by cell, row
-# number then {column: text}). Its wording is kept; a place is the text before the first bracket.
+# number then {column: text}; six tabs by now). Its wording is kept; a place is the text before the first bracket.
 GUIDE = json.load(open(os.path.join(ROOT, 'sources', 'location-guide', 'tabs.json'), encoding='utf-8'))
 ITEM_N = {nk(x['n']): x['i'] for x in (items_file or {'list': []})['list']}
 def guide_item(name):
@@ -988,6 +988,22 @@ for col, pl in T[4].items():
 for col, price in T[11].items():
     p = POKE_N.get(nk(T[12][col]))
     if p: npc({'k': 'g', 'pl': 'Dehara City', 'sp': 'Game Corner', 'p': [p], '$': int(float(price)), 'cur': 'Coins'})
+# Legendary and mythical Pokémon and Ultra Beasts: blocks of a name row, a "Requires | Location" row, then lines of each.
+LG = GUIDE['LegendMythical & Ultra Beasts']
+for k, (r, c) in enumerate(LG):
+    if k + 1 >= len(LG) or LG[k + 1][1].get('0') != 'Requires': continue
+    body = []
+    for r2, c2 in LG[k + 2:]:
+        if r2 > r + 12 or (len(c2) == 1 and '0' in c2 and c2['0'].endswith(('Pokémon', 'Beasts'))): break
+        if any(LG[j][0] == r2 + 1 and LG[j][1].get('0') == 'Requires' for j in range(len(LG))): break
+        body.append(c2)
+    for col, name in c.items():
+        ids = [POKE_N.get(nk(x)) for x in re.split(r',\s*|/|\s*\+\s*', {'Swords of Justice': 'Cobalion, Terrakion, Virizion'}.get(name, name))]
+        req = [b[col] for b in body if col in b]; loc = [b[str(int(col) + 1)] for b in body if str(int(col) + 1) in b]
+        if None in ids or not loc: note('Location Guide rows with no match in the pack (left out)', f'Legendary: {name}'); continue
+        pl, det, need = where(loc[0])
+        npc({'k': 'g', 'pl': pl, **({'sp': ' · '.join(x for x in [det] + loc[1:] if x)} if det or loc[1:] else {}), 'p': ids,
+             **({'need': ' · '.join(x for x in [need] + req if x)} if need or req else {}), 'note': 'Static encounter'})
 files['npcs.json'] = npcs
 files['index.json'] = index
 files['meta.json'] = meta

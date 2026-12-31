@@ -30,9 +30,9 @@ here: `scripts/fetch_sources.sh` downloads them at pinned commits into `.sources
 
 ## Location Guide
 
-`location-guide/tabs.json` holds five tabs of the Pokémon Unbound community's Location Guide, a Google Sheet at
+`location-guide/tabs.json` holds six tabs of the Pokémon Unbound community's Location Guide, a Google Sheet at
 <https://docs.google.com/spreadsheets/d/1PyGm-yrit5Ow6cns2tBA9VEMwLVMzn3YhDRipABjLUM>: `TM & HM`, `Megastone`,
-`Z-Crystal`, `Gift & Static Encounters` and `In-game trades & Game Corner`. Read on 2026-12-30, cell by cell (row
+`Z-Crystal`, `Gift & Static Encounters`, `LegendMythical & Ultra Beasts` and `In-game trades & Game Corner`. Read on 2026-12-30, cell by cell (row
 number, then column → text), wording unchanged; pictures and the other tabs are not copied.
 
 The sheet states no licence and does not name its authors. It is © them, used here with credit and without any
