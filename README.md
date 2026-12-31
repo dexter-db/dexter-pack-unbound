@@ -9,7 +9,7 @@ The Pokémon Company. It contains no game, ROM or patch. See [CREDITS.md](CREDIT
 
 ## Use it
 
-In Dexter: menu → **Packs** → add from a file or from a link.
+Open <https://dexter-db.github.io/dexter-pack-unbound/> and tap **Add to Dexter**, or in Dexter: menu → **Packs** → add from a file or from a link.
 
 - Link: `https://raw.githubusercontent.com/dexter-db/dexter-pack-unbound/main/dist/unbound.dexpack`
 - File: download [`dist/unbound.dexpack`](dist/unbound.dexpack) and pick it.

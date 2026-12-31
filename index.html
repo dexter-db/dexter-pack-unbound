@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pokémon Unbound pack for Dexter</title>
+<meta name="description" content="Pokémon Unbound's Pokémon, moves, abilities, learnsets, evolutions and encounters, as a data pack for the Dexter Pokédex app. Unofficial.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#16181d;--mut:#5d6470;--line:#e3e6ea;--card:#f3f4f6;--red:#dc1f2e}
+@media (prefers-color-scheme:dark){:root{--bg:#14161a;--ink:#f1f2f4;--mut:#9aa1ad;--line:#2a2e35;--card:#1d2026}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:620px;margin:0 auto;padding:40px 20px 56px}
+.k{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+h1{font-size:34px;line-height:1.12;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:20px;margin:36px 0 10px}
+p{margin:0 0 14px}
+.mut{color:var(--mut)}.sm{font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 10px}
+.btn{flex:1 1 220px;display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 18px;border-radius:12px;font-weight:700;text-decoration:none;background:var(--red);color:#fff;border:1px solid var(--red)}
+.btn.alt{background:var(--bg);color:var(--ink);border-color:var(--line)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;width:7.5em;padding-right:12px}
+ul{margin:0 0 14px;padding-left:20px}li{margin:0 0 6px}
+code{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--card);padding:10px 12px;border-radius:8px;display:block;overflow-wrap:anywhere;user-select:all}
+a{color:inherit}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<p class="k">Data pack for Dexter</p>
+<h1>Pokémon Unbound</h1>
+<p>Unbound's own Pokémon stats, types and abilities, moves, learnsets, TMs, tutors, egg moves, evolutions and wild encounters, for <a href="https://dexter-db.github.io">Dexter</a>, the offline Pokédex app.</p>
+<div class="acts">
+  <a class="btn" href="https://dexter-db.github.io/?pack=https%3A%2F%2Fraw.githubusercontent.com%2Fdexter-db%2Fdexter-pack-unbound%2Fmain%2Fdist%2Funbound.dexpack">Add to Dexter</a>
+  <a class="btn alt" href="dist/unbound.dexpack" download="unbound.dexpack">Download file</a>
+</div>
+<p class="mut sm">Add to Dexter opens the app and asks before adding anything. With the downloaded file: Dexter → gear → Packs → Add file.</p>
+
+<h2>Link</h2>
+<p class="sm mut">To paste under Packs → Add link:</p>
+<code>https://raw.githubusercontent.com/dexter-db/dexter-pack-unbound/main/dist/unbound.dexpack</code>
+
+<h2>Contents</h2>
+<table>
+<tr><td>Pokémon</td><td>1,121: 906 species, with Mega, regional and Gigantamax forms</td></tr>
+<tr><td>Moves</td><td>871, with Unbound's power, accuracy, PP, type and in-game text</td></tr>
+<tr><td>Abilities</td><td>289, including Unbound's 23 new or renamed ones</td></tr>
+<tr><td>Learnsets</td><td>Level-up, 120 TMs, 8 HMs, 146 tutor moves, egg moves</td></tr>
+<tr><td>Evolutions</td><td>Every chain, with Unbound's methods</td></tr>
+<tr><td>Encounters</td><td>122 maps: grass and caves by day and night, surfing, rods, Rock Smash</td></tr>
+<tr><td>Items</td><td>687, with every TM and HM's Unbound move</td></tr>
+</table>
+
+<h2>Limits</h2>
+<ul class="sm">
+<li>No damage or catch calculator, gifts, trades, raids, trainers or shops.</li>
+<li>Items show official descriptions; Unbound-only items are missing.</li>
+<li>Some encounter tables are left out because their maps aren't named in the source.</li>
+<li>The game is closed source. This is built from what its developers and community have published and can differ from the released game. Where they disagree, the game is right.</li>
+</ul>
+
+<h2>Credits</h2>
+<p class="sm">Pokémon Unbound, Complete Fire Red Upgrade and Dynamic Pokémon Expansion are by <a href="https://github.com/Skeli789">Skeli789</a> and contributors. The encounter table comes from the <a href="https://github.com/ydarissep/Unbound-Pokedex">Unbound Pokédex</a> by ydarissep. Names, ids and sprites come from <a href="https://pokeapi.co">PokéAPI</a> and move flags from <a href="https://github.com/smogon/pokemon-showdown">Pokémon Showdown</a>, by way of Dexter. Full details and terms: <a href="https://github.com/dexter-db/dexter-pack-unbound/blob/main/CREDITS.md">CREDITS.md</a>.</p>
+
+<footer class="mut sm">
+<p>Unofficial and non-commercial. Not made or endorsed by the Unbound team, Nintendo, Creatures Inc., GAME FREAK inc. or The Pokémon Company. Contains no game, ROM or patch.</p>
+<p><a href="https://github.com/dexter-db/dexter-pack-unbound">Source</a> · <a href="https://github.com/dexter-db/dexter-pack-unbound/issues">Report a mistake or ask for removal</a></p>
+</footer>
+</main>
+</body>
+</html>
