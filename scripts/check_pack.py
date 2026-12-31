@@ -31,11 +31,14 @@ except Exception as e:
 if not isinstance(pack, dict): sys.exit('top level is not an object')
 
 # ---- manifest
-MAN = {'dexpack': int, 'id': str, 'name': str, 'short': str, 'version': str, 'built': str, 'vg': int, 'gen': int, 'calc': bool, 'catch': bool,
+MAN = {'dexpack': int, 'id': str, 'name': str, 'short': str, 'version': str, 'built': str, 'vg': int, 'gen': int, 'calc': bool, 'catch': (bool, str),
        'credits': list, 'files': dict}
 for k, t in MAN.items():
     if k not in pack: err('manifest: missing field', k)
-    elif not isinstance(pack[k], t) or (t is int and isinstance(pack[k], bool)): err('manifest: wrong type', f'{k} should be {t.__name__}')
+    elif not isinstance(pack[k], t) or (t is int and isinstance(pack[k], bool)): err('manifest: wrong type', f'{k} should be {getattr(t, "__name__", "true, false or a rule set")}')
+# catch: false (no calculator), true (the official rules of `gen`) or the name of a rule set the app has
+CATCH_RULES = {'cfru'}
+if isinstance(pack.get('catch'), str) and pack['catch'] not in CATCH_RULES: err('manifest: unknown catch rule set', f"{pack['catch']} (known: {', '.join(sorted(CATCH_RULES))})")
 if errors:
     for k, v in errors.items(): print('ERROR', k + ':', ', '.join(v))
     sys.exit(1)
@@ -383,7 +386,7 @@ if args.dexter:
         if d is None: warn('no Dexter file to compare with', name); continue
         compared += 1
         if shape(d) != shape(val): err('top-level type differs from Dexter’s', f'{name}: {shape(val)} vs {shape(d)}'); continue
-        if isinstance(d, dict) and not re.fullmatch(r'(l\d+|learn|chains|hm)\.json', name):
+        if isinstance(d, dict) and not re.fullmatch(r'(l\d+|learn|chains|hm|sd)\.json', name):
             for k in d:
                 if k not in val: err('top-level key Dexter has is missing', f'{name}: {k}')
                 elif shape(d[k]) != shape(val[k]): err('type of a top-level key differs from Dexter’s', f'{name}: {k}')

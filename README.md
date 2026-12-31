@@ -28,7 +28,10 @@ Open <https://dexter-db.github.io/dexter-pack-unbound/> and tap **Add to Dexter*
 
 Not in it, or not Unbound's own:
 
-- **No calculators.** The damage and catch calculators are switched off for the pack.
+- **Calculators are close, not exact.** Damage follows Gen 8 rules with Unbound's stats, types and move values;
+  Unbound's own moves do damage from power, type and category only ("Effects not modelled"), and its own
+  abilities are left out unless they are renamed copies of official ones. Catching follows the engine's public
+  capture routine with its public settings; wild double battles, raids and the Safari Zone are left out.
 - **No gifts, trades, static encounters, raids, trainers, shops or tutor locations.**
 - **43 encounter tables are left out** because the source could not name their maps.
 - **Items are names and official descriptions only.** The published sources have no item table, so

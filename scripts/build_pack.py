@@ -311,6 +311,9 @@ def add_ability(const, name, text, like=None):
     else:
         a = {'i': custom_id(const), 'n': name, 'g': GEN, 'e': text or (like['f'] if like else ''), 'l': '', 'f': text or (like['f'] if like else '')}
         if like:
+            # the damage calculator treats it as that ability, when the game describes the two in the same words
+            # (Drill Beak shares Merciless's slot but does something else)
+            if not text or text == like.get('f'): a['like'] = like['i']
             a['l'] = f"Works like {like['n']}." + (' ' + like['l'] if like.get('l') else '')
             if not text: a['e'] = f"Works like {like['n']}."
         note('Custom abilities (not in PokéAPI; given ids from ids.json)', f"{const} = {name}" + (f" (clone of {like['n']})" if like else ''))
@@ -913,6 +916,8 @@ files['moves.json'] = moves_out
 files['chains.json'] = {str(k): v for k, v in chains.items()}
 files['avail.json'] = avail
 files['hm.json'] = hm
+# Showdown's id for each Pokémon, for the damage calculator; one without an entry is given its own stats and types there
+files['sd.json'] = {str(e['i']): D_SD[str(e['i'])] for e in index if str(e['i']) in D_SD}
 files['breed.json'] = {'g': D_BREED['g'], 's': {str(k): v for k, v in sorted(breed_s.items())}}
 files['learn.json'] = {str(m): [[p, 1 << (GEN - 1)] for p in sorted(d)] for m, d in sorted(learn.items())}
 files[f'l{VG}.json'] = lfile
@@ -937,7 +942,7 @@ CREDITS = [
 ]
 pack = collections.OrderedDict([
     ('dexpack', 1), ('id', PACK_ID), ('name', PACK_NAME), ('short', PACK_SHORT), ('version', VERSION), ('built', meta['src']['built']),
-    ('vg', VG), ('gen', GEN), ('calc', False), ('catch', False), ('credits', CREDITS), ('files', files)])
+    ('vg', VG), ('gen', GEN), ('calc', True), ('mech', ['z', 'max']), ('catch', 'cfru'), ('credits', CREDITS), ('files', files)])
 
 os.makedirs(args.out, exist_ok=True)
 raw = json.dumps(pack, separators=(',', ':'), ensure_ascii=False).encode('utf-8')

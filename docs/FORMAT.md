@@ -21,8 +21,9 @@ and every data file inside it, as learned from Dexter's `scripts/build_data.py` 
 | `built` | text | `YYYY-MM-DD`. |
 | `vg` | number | The pack's game ("version group") id, 1000 or more. Its single version has the same id. |
 | `gen` | number | 1–9: whose battle rules, type chart and stat formula the game follows. |
-| `calc` | true/false | Whether the damage calculator may be offered. `false` unless the game's rules are the official ones for `gen`. |
-| `catch` | true/false | The same for the catch calculator. |
+| `calc` | true/false | Whether the damage calculator is offered: `true` when battles follow the rules of `gen`. The pack's stats, types and move values are laid over the calculator's; `sd.json` and `like` (below) help it. |
+| `mech` | list, optional | With `calc`: which of `"z"`, `"max"`, `"tera"` the game has. Without it, the one its generation had. |
+| `catch` | false, true or a name | The catch calculator: none, the official rules of `gen`, or an engine's own routine that Dexter has (`"cfru"`: Complete Fire Red Upgrade). |
 | `credits` | list | `{what, who, url, terms}`, all text. Shown to the user. |
 | `files` | object | `{"index.json": …, "meta.json": …, …}`: file name → the parsed JSON value. |
 
@@ -229,7 +230,7 @@ A machine is an item with `tm`: `[[move, vg]]`. It is shown by its move, and hid
 
 `npcs.json` (tutors, trades, gifts, shops; shape in Dexter's `scripts/npcs/README.md`; ids are
 `game × 1000 + n`; not tried in a pack), `text.json` (older wordings; pointless for one game),
-`sd.json` (Pokémon → Pokémon Showdown id, for the damage calculator).
+`sd.json` (Pokémon → Pokémon Showdown id, for the damage calculator). For the same purpose an ability in `meta.abil` that is a renamed copy of an official one carries `like`, that ability's id.
 
 ## Known limits (for pack authors)
 
