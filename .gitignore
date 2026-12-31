@@ -1,0 +1,6 @@
+# engine sources fetched at pinned commits by scripts/fetch_sources.sh
+.sources/
+# unpacked copy of the pack, for looking at (build_pack.py --unpacked)
+dist/*/
+__pycache__/
+*.pyc
