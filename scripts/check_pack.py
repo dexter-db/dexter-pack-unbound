@@ -77,6 +77,21 @@ if 'missing file the app cannot start without' in errors:
 for name in ('learn.json', 'avail.json', 'breed.json'):
     if name not in F: warn('missing file', {'learn.json': 'learn.json (a move page waits for it forever)', 'avail.json': 'avail.json (game filters fall back to generation)',
                                               'breed.json': 'breed.json (no egg-move parents)'}[name])
+# npcs.json: every entry's game, id, kind and the Pokémon, moves and items it names
+if isinstance(F.get('npcs.json'), list) and isinstance(F.get('index.json'), list):
+    _p = {e.get('i') for e in F['index.json']}; _m = {m.get('i') for m in F.get('moves.json', [])}
+    _it = {x.get('i') for x in (F.get('items.json') or {}).get('list', [])}; _seen = set()
+    for n in F['npcs.json']:
+        w = f"npcs.json: {n.get('i')}"
+        if n.get('g') != pack.get('vg') or not isinstance(n.get('i'), int) or n['i'] // 1000 != pack.get('vg') or n['i'] in _seen: err('NPC id or game wrong (id = game × 1000 + 1…999, each once)', w)
+        _seen.add(n.get('i'))
+        if n.get('k') not in ('t', 'x', 'g', 's', 'i', 'f') or not n.get('pl'): err('NPC needs a kind (t x g s i f) and a place', w)
+        for p in (n.get('p') or []) + (n.get('w') or []):
+            if p not in _p: err('NPC names a Pokémon the pack does not have', f'{w}: {p}')
+        for m in n.get('m') or []:
+            if m[0] not in _m: err('NPC names a move the pack does not have', f'{w}: {m[0]}')
+        for x in (n.get('it') if isinstance(n.get('it'), list) else []):
+            if x[0] not in _it: err('NPC names an item the pack does not have', f'{w}: {x[0]}')
 for name in ('npcs.json', 'text.json', 'sd.json', 'items.json', 'hm.json'):
     if name not in F: warn('optional file not in the pack', name)
 

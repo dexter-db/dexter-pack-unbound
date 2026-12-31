@@ -1,0 +1,2295 @@
+{
+"TM & HM": [
+[
+1,
+{
+"0": "No.",
+"1": "Name",
+"3": "Type",
+"5": "Location"
+}
+],
+[
+2,
+{
+"0": "001",
+"2": "Focus Punch",
+"6": "Victory Road (In the outdoor hedge maze)"
+}
+],
+[
+3,
+{
+"0": "002",
+"2": "Dragon Claw",
+"6": "Victory Road (On the snowy cliffs after using Rock Climb)"
+}
+],
+[
+4,
+{
+"0": "003",
+"2": "Water Pulse",
+"6": "Valley Cave (On B1F after crossing the blue bridge)"
+}
+],
+[
+5,
+{
+"0": "004",
+"2": "Calm Mind",
+"6": "Fallshore City (Purchase in the marketplace for 10000₽)"
+}
+],
+[
+6,
+{
+"0": "005",
+"2": "Roar",
+"6": "Crystal Peak (In the large room on 1F after using Surf)"
+}
+],
+[
+7,
+{
+"0": "006",
+"2": "Toxic",
+"6": "Cootes Bog (On the east side of the bog after using Surf)"
+}
+],
+[
+8,
+{
+"0": "007",
+"2": "Hail",
+"6": "Icy Hole (Receive from a Clown after helping him escape)"
+}
+],
+[
+9,
+{
+"0": "008",
+"2": "Bulk Up",
+"6": "Fallshore City (Purchase in the marketplace for 10000₽)"
+}
+],
+[
+10,
+{
+"0": "009",
+"2": "Bullet Seed",
+"6": "Route 5 (On the east side of the route after using Cut)"
+}
+],
+[
+11,
+{
+"0": "010",
+"2": "Hidden Power",
+"6": "Fallshore City (Receive from the Hidden Power man in his home)"
+}
+],
+[
+12,
+{
+"0": "011",
+"2": "Sunny Day",
+"6": "Route 16 (Receive from a Clown after showing him Solrock or Solgaleo)"
+}
+],
+[
+13,
+{
+"0": "012",
+"2": "Taunt",
+"6": "Seaport City (Hiding behind the Mart)"
+}
+],
+[
+14,
+{
+"0": "013",
+"2": "Ice Beam",
+"6": "Icicle Cave (On 4F after defeating a pair of Ace Trainers)"
+}
+],
+[
+15,
+{
+"0": "014",
+"2": "Blizzard",
+"6": "Icicle Cave (On B1F after pushing a boulder down a hole)"
+}
+],
+[
+16,
+{
+"0": "015",
+"2": "Hyper Beam",
+"6": "Dehara Dept. (Purchase on B4F for 50000₽)"
+}
+],
+[
+17,
+{
+"0": "016",
+"2": "Light Screen",
+"6": "Dehara City Game Corner (Purchase for 2000 Coins)"
+}
+],
+[
+18,
+{
+"0": "017",
+"2": "Protect",
+"6": "Fallshore City (Seaport City if the Difficulty is set to Insane) (Purchase in the marketplace for 10000₽)"
+}
+],
+[
+19,
+{
+"0": "018",
+"2": "Rain Dance",
+"6": "Auburn Waterway (Receive from a Clown after finding him hiding)"
+}
+],
+[
+20,
+{
+"0": "019",
+"2": "Giga Drain",
+"6": "Redwood Forest (Near the exit to Cube Corp. after using Cut)"
+}
+],
+[
+21,
+{
+"0": "020",
+"2": "Safeguard",
+"6": "Battle Tower (Purchase for 16 BP)"
+}
+],
+[
+22,
+{
+"0": "021",
+"2": "Frustration",
+"6": "Tomb of Borrius (On B1F after navigating through the hell cracked floor)"
+}
+],
+[
+23,
+{
+"0": "022",
+"2": "Solar Beam",
+"6": "Magnolia Fields (Underneath a treetop on the southern half of the east side of the route)"
+}
+],
+[
+24,
+{
+"0": "023",
+"2": "Iron Tail",
+"6": "Route 14 (On a beach after resurfacing with the ADM)"
+}
+],
+[
+25,
+{
+"0": "024",
+"2": "Thunderbolt",
+"6": "Thundercap Mountain (On 1F by Epidimy Town entrance after using Surf)"
+}
+],
+[
+26,
+{
+"0": "025",
+"2": "Thunder",
+"6": "Thundercap Mountain (Near the peak after using Rock Climb)"
+}
+],
+[
+27,
+{
+"0": "026",
+"2": "Earthquake",
+"6": "Great Desert (Above the Tomb of Borrius after using Rock Climb)"
+}
+],
+[
+28,
+{
+"0": "027",
+"2": "Return",
+"6": "Blizzard City (Reward for completing the “Bad Babysitter” mission)"
+}
+],
+[
+29,
+{
+"0": "028",
+"2": "Dig",
+"6": "Lost Tunnel (Reward for completing the “Island Saviour” mission)"
+}
+],
+[
+30,
+{
+"0": "029",
+"2": "Psychic",
+"6": "Fallshore City (Above the KBT Expressway after using Waterfall)"
+}
+],
+[
+31,
+{
+"0": "030",
+"2": "Shadow Ball",
+"6": "Route 9 (Center of the lake)"
+}
+],
+[
+32,
+{
+"0": "031",
+"2": "Brick Break",
+"6": "Ruins of Void (On B3F after using Rock Smash)"
+}
+],
+[
+33,
+{
+"0": "032",
+"2": "Double Team",
+"6": "Dehara City Game Corner (Purchase for 3000 Coins)"
+}
+],
+[
+34,
+{
+"0": "033",
+"2": "Reflect",
+"6": "Dehara City Game Corner (Purchase for 2000 Coins)"
+}
+],
+[
+35,
+{
+"0": "034",
+"2": "Shock Wave",
+"6": "Blizzard City (Purchase from the Mart for 10000₽)"
+}
+],
+[
+36,
+{
+"0": "035",
+"2": "Flamethrower",
+"6": "Cinder Volcano (On 1F after crossing over the magma)"
+}
+],
+[
+37,
+{
+"0": "036",
+"2": "Sludge Bomb",
+"6": "Antisis Sewers (In the south room after using Waterfall)"
+}
+],
+[
+38,
+{
+"0": "037",
+"2": "Sandstorm",
+"6": "Great Desert (Receive from a Clown after smashing all of the rocks in the west section of the desert)"
+}
+],
+[
+39,
+{
+"0": "038",
+"2": "Fire Blast",
+"6": "Cinder Volcano (On 3F after using Rock Climb)"
+}
+],
+[
+40,
+{
+"0": "039",
+"2": "Rock Tomb",
+"6": "Blizzard City (Purchase from the Mart for 10000₽)"
+}
+],
+[
+41,
+{
+"0": "040",
+"2": "Aerial Ace",
+"6": "Blizzard City (Reward for defeating the Gym Leader)"
+}
+],
+[
+42,
+{
+"0": "041",
+"2": "Torment",
+"6": "Shadow Base (On B2F behind a locked door)"
+}
+],
+[
+43,
+{
+"0": "042",
+"2": "Facade",
+"6": "Fallshore City (Reward for defeating the Gym Leader)"
+}
+],
+[
+44,
+{
+"0": "043",
+"2": "Secret Power",
+"6": "Dehara City Game Corner (Purchase for 3000 Coins)"
+}
+],
+[
+45,
+{
+"0": "044",
+"2": "Rest",
+"6": "Valley Cave (On B1F after using Surf)"
+}
+],
+[
+46,
+{
+"0": "045",
+"2": "Attract",
+"6": "Route 3 (On a beach next to a Fisherman after using Surf)"
+}
+],
+[
+47,
+{
+"0": "046",
+"2": "Thief",
+"6": "Crater Town (Reward for defeating the Gym Leader)"
+}
+],
+[
+48,
+{
+"0": "047",
+"2": "Steel Wing",
+"6": "Route 12 (On the east side of the route after hoping a ledge)"
+}
+],
+[
+49,
+{
+"0": "048",
+"2": "Skill Swap",
+"6": "Ruins of Void (On the cliffs after both resurfacing with the ADM and using Rock Climb)"
+}
+],
+[
+50,
+{
+"0": "049",
+"2": "Leech Fang",
+"6": "Redwood Village (Reward for defeating the Gym Leader)"
+}
+],
+[
+51,
+{
+"0": "050",
+"2": "Overheat",
+"6": "Crystal Peak (On 1F in the left room after hiding blue & red crystals)"
+}
+],
+[
+52,
+{
+"0": "051",
+"2": "Roost",
+"6": "Route 13 (On some rocky ground after using Rock Climb)"
+}
+],
+[
+53,
+{
+"0": "052",
+"2": "Focus Blast",
+"6": "Dehara Dept. (Purchase on B4F for 30000₽)"
+}
+],
+[
+54,
+{
+"0": "053",
+"2": "Energy Ball",
+"6": "Seaport City (Purchase in the marketplace for 20000₽)"
+}
+],
+[
+55,
+{
+"0": "054",
+"2": "False Swipe",
+"6": "Route 10 (Next to a fence above the Camper)"
+}
+],
+[
+56,
+{
+"0": "055",
+"2": "Brine",
+"6": "Blizzard City (Purchase from the Mart for 10000₽)"
+}
+],
+[
+57,
+{
+"0": "056",
+"2": "Hone Claws",
+"6": "Icicle Cave (Reward for completing “The Food Thief” mission)"
+}
+],
+[
+58,
+{
+"0": "057",
+"2": "Charge Beam",
+"6": "Seaport City (Purchase in the marketplace for 10000₽)"
+}
+],
+[
+59,
+{
+"0": "058",
+"2": "Endure",
+"6": "Battle Tower (Purchase for 24 BP)"
+}
+],
+[
+60,
+{
+"0": "059",
+"2": "Dragon Pulse",
+"6": "Route 18 (North of the Pokémon Center after using Cut)"
+}
+],
+[
+61,
+{
+"0": "060",
+"2": "Drain Punch",
+"6": "Antisis City (Reward for defeating the Gym Leader)"
+}
+],
+[
+62,
+{
+"0": "061",
+"2": "Will-O-Wisp",
+"6": "Dehara City Game Corner (Purchase for 4000 Coins)"
+}
+],
+[
+63,
+{
+"0": "062",
+"2": "Silver Wind",
+"6": "Flower Paradise (Reward for completing the “Honey Gather” mission)"
+}
+],
+[
+64,
+{
+"0": "063",
+"2": "Venoshock",
+"6": "Blizzard City (Purchase from the Mart for 10000₽)"
+}
+],
+[
+65,
+{
+"0": "064",
+"2": "Explosion",
+"6": "Dehara Dept. (Purchase on B4F for 40000₽)"
+}
+],
+[
+66,
+{
+"0": "065",
+"2": "Shadow Claw",
+"6": "Route 11 (On the cliffs after using Rock Climb)"
+}
+],
+[
+67,
+{
+"0": "066",
+"2": "Payback",
+"6": "Route 4 (After using Cut outside the western Grim Woods exit)"
+}
+],
+[
+68,
+{
+"0": "067",
+"2": "Recycle",
+"6": "Antisis Sewers (In the north room)"
+}
+],
+[
+69,
+{
+"0": "068",
+"2": "Giga Impact",
+"6": "Dehara Dept. (Purchase on B4F for 40000₽)"
+}
+],
+[
+70,
+{
+"0": "069",
+"2": "Rock Polish",
+"6": "Icicle Cave (On B1F after sliding around the ice and using Rock Smash)"
+}
+],
+[
+71,
+{
+"0": "070",
+"2": "Flash",
+"6": "Crater Town (A gift in the Mart)"
+}
+],
+[
+72,
+{
+"0": "071",
+"2": "Stone Edge",
+"6": "Crystal Peak (On 1F in the right room after hiding yellow crystals)"
+}
+],
+[
+73,
+{
+"0": "072",
+"2": "Avalanche",
+"6": "Frost Mountain (On 2F after going up an alternate ladder)"
+}
+],
+[
+74,
+{
+"0": "073",
+"2": "Thunder Wave",
+"6": "Thundercap Mountain (Reward for completing “The Wayward Kid” mission)"
+}
+],
+[
+75,
+{
+"0": "074",
+"2": "Gyro Ball",
+"6": "Route 6 (After surfing to rocky ground and using Rock Climb)"
+}
+],
+[
+76,
+{
+"0": "075",
+"2": "Swords Dance",
+"6": "Dehara City Game Corner (Purchase for 4000 Coins)"
+}
+],
+[
+77,
+{
+"0": "076",
+"2": "Stealth Rock",
+"6": "Cinder Volcano (On B1F in the Shadow's storage area after using both Strength & Rock Smash)"
+}
+],
+[
+78,
+{
+"0": "077",
+"2": "Flame Charge",
+"6": "Autl Woods (Underneath a treetop after using Surf in the eastern hidden pathway)"
+}
+],
+[
+79,
+{
+"0": "078",
+"2": "Low Sweep",
+"6": "Blizzard City (Purchase from the Mart for 10000₽)"
+}
+],
+[
+80,
+{
+"0": "079",
+"2": "Dark Pulse",
+"6": "Frost Mountain (On 1F after using Rock Climb near the entrance)"
+}
+],
+[
+81,
+{
+"0": "080",
+"2": "Rock Slide",
+"6": "Frost Mountain (On 2F after using Rock Climb)"
+}
+],
+[
+82,
+{
+"0": "081",
+"2": "X-Scissor",
+"6": "Vivill Woods (Near mushrooms hiding Paras after using Surf)"
+}
+],
+[
+83,
+{
+"0": "082",
+"2": "Sleep Talk",
+"6": "Dehara City Game Corner (Purchase for 4000 Coins)"
+}
+],
+[
+84,
+{
+"0": "083",
+"2": "Scald",
+"6": "Route 14 (After using Rock Climb above the KBT Expressway)"
+}
+],
+[
+85,
+{
+"0": "084",
+"2": "Poison Jab",
+"6": "Seaport City (Purchase in the marketplace for 20000₽)"
+}
+],
+[
+86,
+{
+"0": "085",
+"2": "Dream Eater",
+"6": "Tarmigan Town (Receive in the Dream Reasearch Lab)"
+}
+],
+[
+87,
+{
+"0": "086",
+"2": "Grass Knot",
+"6": "Dresco Town (Reward for defeating the Gym Leader)"
+}
+],
+[
+88,
+{
+"0": "087",
+"2": "Swagger",
+"6": "Dehara City Game Corner (Purchase for 2000 Coins)"
+}
+],
+[
+89,
+{
+"0": "088",
+"2": "Pluck",
+"6": "Blizzard City (Purchase from the Mart for 10000₽)"
+}
+],
+[
+90,
+{
+"0": "089",
+"2": "U-Turn",
+"6": "Auburn Waterway (In the foresty area after using both Surf & Cut)"
+}
+],
+[
+91,
+{
+"0": "090",
+"2": "Substitute",
+"6": "Battle Tower (Purchase for 32 BP)"
+}
+],
+[
+92,
+{
+"0": "091",
+"2": "Flash Cannon",
+"6": "Thundercap Mountain (On 2F after using Rock Climb)"
+}
+],
+[
+93,
+{
+"0": "092",
+"2": "Volt Switch",
+"6": "Dehara City (Reward for defeating the Gym Leader)"
+}
+],
+[
+94,
+{
+"0": "093",
+"2": "Dragon Tail",
+"6": "Rift Cave (On 2F after wandering around for a while)"
+}
+],
+[
+95,
+{
+"0": "094",
+"2": "Incinerate",
+"6": "Cinder Volcano (On 3F near the Battle Girl)"
+}
+],
+[
+96,
+{
+"0": "095",
+"2": "Struggle Bug",
+"6": "Route 6 (Near the ocean between two ledges after battling the Sun Trio)"
+}
+],
+[
+97,
+{
+"0": "096",
+"2": "Bulldoze",
+"6": "Blizzard City (Purchase from the Mart for 10000₽)"
+}
+],
+[
+98,
+{
+"0": "097",
+"2": "Frost Breath",
+"6": "Bellin Town (After using Rock Climb)"
+}
+],
+[
+99,
+{
+"0": "098",
+"2": "Work Up",
+"6": "Crater Town (Reward for completing “The Black Emboar” mission)"
+}
+],
+[
+100,
+{
+"0": "099",
+"2": "Wild Charge",
+"6": "Seaport City (In the warehouse where a scientist was experimenting on an Electivire)"
+}
+],
+[
+101,
+{
+"0": "100",
+"2": "Infestation",
+"6": "Grim Woods (Near a Bug Catcher on the north side of the forest)"
+}
+],
+[
+102,
+{
+"0": "101",
+"2": "Power-Up Punch",
+"6": "Valley Cave (After using Rock Climb and destroying the tablet)"
+}
+],
+[
+103,
+{
+"0": "102",
+"2": "Dazzling Gleam",
+"6": "Redwood Village (Underneath a treetop)"
+}
+],
+[
+104,
+{
+"0": "103",
+"2": "Sludge Wave",
+"6": "Battle Tower (Purchase for 48 BP)"
+}
+],
+[
+105,
+{
+"0": "104",
+"2": "Psyshock",
+"6": "Route 17 (After using Rock Climb on the eastern beach)"
+}
+],
+[
+106,
+{
+"0": "105",
+"2": "Brutal Swing",
+"6": "Dresco Town (After using Surf)"
+}
+],
+[
+107,
+{
+"0": "106",
+"2": "Smart Strike",
+"6": "Route 10 (Reward for completing “The Terror Granbull” mission)"
+}
+],
+[
+108,
+{
+"0": "107",
+"2": "Acrobatics",
+"6": "Antisis City (Receive from a Shocker after showing him a Pokémon with Eerie Impulse)"
+}
+],
+[
+109,
+{
+"0": "108",
+"2": "Snarl",
+"6": "Route 7 (In the patch of grass next to the entrance of Frost Mountain)"
+}
+],
+[
+110,
+{
+"0": "109",
+"2": "Defog",
+"6": "Antisis Sewers (Receive from a Clown after showing him a Pokémon with Sweet Scent)"
+}
+],
+[
+111,
+{
+"0": "110",
+"2": "Draining Kiss",
+"6": "Vivill Warehouse (After diving underwater in the Research Lab)"
+}
+],
+[
+112,
+{
+"0": "111",
+"2": "Smack Down",
+"6": "Gurun Town (Reward for completing the “As Hard as They Come” mission)"
+}
+],
+[
+113,
+{
+"0": "112",
+"2": "Round",
+"6": "Route 2 (In the middle of Challenge Road after using Cut)"
+}
+],
+[
+114,
+{
+"0": "113",
+"2": "Echoed Voice",
+"6": "Dehara City Game Corner (Purchase for 2000 Coins)"
+}
+],
+[
+115,
+{
+"0": "114",
+"2": "Natural Gift",
+"6": "Seaport City (A gift in the marketplace)"
+}
+],
+[
+116,
+{
+"0": "115",
+"2": "Quash",
+"6": "Battle Tower (Purchase for 24 BP)"
+}
+],
+[
+117,
+{
+"0": "116",
+"2": "Trick Room",
+"6": "Battle Tower (Purchase for 48 BP)"
+}
+],
+[
+118,
+{
+"0": "117",
+"2": "Fling",
+"6": "Route 16 (After resurfacing with the ADM)"
+}
+],
+[
+119,
+{
+"0": "118",
+"2": "Aurora Veil",
+"6": "Blizzard City (A gift in one of the southern houses)"
+}
+],
+[
+120,
+{
+"0": "119",
+"2": "Sky Drop",
+"6": "Route 4 (After using Waterfall)"
+}
+],
+[
+121,
+{
+"0": "120",
+"2": "Nature Power",
+"6": "Cootes Bog (Reward for completing the “Protector of the Swamp” mission)"
+}
+],
+[
+122,
+{
+"0": "No.",
+"1": "Name",
+"3": "Type",
+"5": "Location"
+}
+],
+[
+123,
+{
+"0": "001",
+"2": "Cut",
+"6": "Storyline (KBT Expressway - After the first battle with Zeph in Cinder Volcano)"
+}
+],
+[
+124,
+{
+"0": "002",
+"2": "Fly",
+"6": "Storyline (Fallshore City - After beating the 4th Gym)"
+}
+],
+[
+125,
+{
+"0": "003",
+"2": "Surf",
+"6": "Storyline (Route 12 - After obtaining Key Stone)"
+}
+],
+[
+126,
+{
+"0": "004",
+"2": "Strength",
+"6": "Epidimy Town"
+}
+],
+[
+127,
+{
+"0": "005",
+"2": "Dive",
+"6": "Seaport City"
+}
+],
+[
+128,
+{
+"0": "006",
+"2": "Rock Smash",
+"6": "Blizzard City"
+}
+],
+[
+129,
+{
+"0": "007",
+"2": "Waterfall",
+"6": "Polder Town (Reward for defeating the Gym Leader)"
+}
+],
+[
+130,
+{
+"0": "008",
+"2": "Rock Climb",
+"6": "Route 16"
+}
+]
+],
+"Megastone": [
+[
+1,
+{
+"0": "No.",
+"1": "Name",
+"4": "Location"
+}
+],
+[
+2,
+{
+"0": "001",
+"2": "Abomasite",
+"5": "Frozen Forest (After using Rock Climb)"
+}
+],
+[
+3,
+{
+"0": "002",
+"2": "Absolite",
+"5": "Reward for defeating the Mega Trainer in a small room on Crystal Peak"
+}
+],
+[
+4,
+{
+"0": "003",
+"2": "Aerodactylite",
+"5": "Crystal Peak (In the puzzle room)"
+}
+],
+[
+5,
+{
+"0": "004",
+"2": "Aggronite",
+"5": "Lost Tunnel"
+}
+],
+[
+6,
+{
+"0": "005",
+"2": "Alakazite",
+"5": "Reward for defeating the Mega Trainer outside of Cliff Cave"
+}
+],
+[
+7,
+{
+"0": "006",
+"2": "Altarianite",
+"5": "Reward for defeating Successor Maxima in Tarmigan Mansion"
+}
+],
+[
+8,
+{
+"0": "007",
+"2": "Ampharosite",
+"5": "Reward for defeating the Mega Trainer in Thundercap Mountain"
+}
+],
+[
+9,
+{
+"0": "008",
+"2": "Audinite",
+"5": "Seaport City warehouse (Hidden item - the “Home for a Hobo” mission must be activated)"
+}
+],
+[
+10,
+{
+"0": "009",
+"2": "Banettite",
+"5": "Grim Woods (After unlocking the Raid Den)"
+}
+],
+[
+11,
+{
+"0": "010",
+"2": "Beedrillite",
+"5": "Reward for completing the “Weed Whacker” mission"
+}
+],
+[
+12,
+{
+"0": "011",
+"2": "Blastoisinite",
+"5": "Magnolia Café (Given by Cathy)"
+}
+],
+[
+13,
+{
+"0": "012",
+"2": "Blazikenite",
+"5": "Cube Corp. (Converted by the Mega Stone Maker by using 5 Fire Gems)"
+}
+],
+[
+14,
+{
+"0": "013",
+"2": "Cameruptite",
+"5": "Reward for defeating the Mega Trainer in Cinder Volcano"
+}
+],
+[
+15,
+{
+"0": "014",
+"2": "Charizardite X",
+"5": "Cinder Volcano (After solving the Braille tablet)"
+}
+],
+[
+16,
+{
+"0": "015",
+"2": "Charizardite Y",
+"5": "Magnolia Café (Given by Abimbola)"
+}
+],
+[
+17,
+{
+"0": "016",
+"2": "Diancite",
+"5": "Reward for completing the “Major Miner” mission"
+}
+],
+[
+18,
+{
+"0": "017",
+"2": "Galladite",
+"5": "Antisis City (Hidden item in the port)"
+}
+],
+[
+19,
+{
+"0": "018",
+"2": "Garchompite",
+"5": "Either found in the Shadow Base warehouse or received as a reward for completing the “Portal Purge” mission"
+}
+],
+[
+20,
+{
+"0": "019",
+"2": "Gardevoirite",
+"5": "Vivill Town (Hidden item in Vivill warehouse)"
+}
+],
+[
+21,
+{
+"0": "020",
+"2": "Gengarite",
+"5": "Victory Road snowy area (Hidden item on a mountain after using Rock Climb)"
+}
+],
+[
+22,
+{
+"0": "021",
+"2": "Glalitite",
+"5": "Reward for defeating the Mega Trainer in Icicle Cave"
+}
+],
+[
+23,
+{
+"0": "022",
+"2": "Gyaradosite",
+"5": "Reward for defeating the Mega Trainer on Route 13"
+}
+],
+[
+24,
+{
+"0": "023",
+"2": "Heracronite",
+"5": "Reward for completing the “Battle of Antisis” mission"
+}
+],
+[
+25,
+{
+"0": "024",
+"2": "Houndoominite",
+"5": "Shadow Base (Hidden item on B3F)"
+}
+],
+[
+26,
+{
+"0": "025",
+"2": "Kangaskhanite",
+"5": "Reward for defeating the Mega Trainer in Redwood Forest"
+}
+],
+[
+27,
+{
+"0": "026",
+"2": "Latiasite",
+"5": "Given by a Ranger in the Mission HQ after completing 45 missions (If you're a girl) - Reward for completing the “No Survivors” mission (If you're a boy)"
+}
+],
+[
+28,
+{
+"0": "027",
+"2": "Latiosite",
+"5": "Given by a Ranger in the Mission HQ after completing 45 missions (If you're a boy) - Reward for completing the “No Survivors” mission (If you're a girl)"
+}
+],
+[
+29,
+{
+"0": "028",
+"2": "Lopunnite",
+"5": "Reward for defeating the Mega Trainers on Route 2"
+}
+],
+[
+30,
+{
+"0": "029",
+"2": "Lucarionite",
+"5": "Reward for completing the “Warmonger” mission"
+}
+],
+[
+31,
+{
+"0": "030",
+"2": "Manectite",
+"5": "Thundercap Mountain (Behind the electric fence)"
+}
+],
+[
+32,
+{
+"0": "031",
+"2": "Mawilite",
+"5": "Icicle Cave (After solving the Braille tablet)"
+}
+],
+[
+33,
+{
+"0": "032",
+"2": "Medichamite",
+"5": "Reward for defeating the Mega Trainer on Route 10"
+}
+],
+[
+34,
+{
+"0": "033",
+"2": "Metagrossite",
+"5": "Either found in the Shadow Base warehouse or received as a reward for completing the “Portal Purge” mission"
+}
+],
+[
+35,
+{
+"0": "034",
+"2": "Mewtwonite X",
+"5": "Use this Mystery Gift code: 6ZT5ZX7RN4KK"
+}
+],
+[
+36,
+{
+"0": "035",
+"2": "Mewtwonite Y",
+"5": "Use this Mystery Gift code: 4QP1SH1BN8JF"
+}
+],
+[
+37,
+{
+"0": "036",
+"2": "Pidgeotite",
+"5": "Reward for defeating the Mega Trainer on Route 17"
+}
+],
+[
+38,
+{
+"0": "037",
+"2": "Pinsirite",
+"5": "Reward for completing the “Numb Skull” mission"
+}
+],
+[
+39,
+{
+"0": "038",
+"2": "Sablenite",
+"5": "Reward for defeating the Mega Trainer on Route 18"
+}
+],
+[
+40,
+{
+"0": "039",
+"2": "Salamencite",
+"5": "Dresco Town (Given by Arthur after defeating Aklove in Ruins of Void)"
+}
+],
+[
+41,
+{
+"0": "040",
+"2": "Sceptilite",
+"5": "Cube Corp. (Converted by the Mega Stone Maker by using 5 Grass Gems)"
+}
+],
+[
+42,
+{
+"0": "041",
+"2": "Scizorite",
+"5": "Reward for defeating the Mega Trainer in Great Desert"
+}
+],
+[
+43,
+{
+"0": "042",
+"2": "Sharpedonite",
+"5": "Reward for completing the “Shark Bait” mission"
+}
+],
+[
+44,
+{
+"0": "043",
+"2": "Slowbronite",
+"5": "South of Seaport City (Hidden item on a beach)"
+}
+],
+[
+45,
+{
+"0": "044",
+"2": "Steelixite",
+"5": "Route 11 (On a mountain east of Fallshore beach after using Surf)"
+}
+],
+[
+46,
+{
+"0": "045",
+"2": "Swampertite",
+"5": "Cube Corp. (Converted by the Mega Stone Maker by using 5 Water Gems)"
+}
+],
+[
+47,
+{
+"0": "046",
+"2": "Tyranitarite",
+"5": "Either found in the Shadow Base warehouse or received as a reward for completing the “Portal Purge” mission"
+}
+],
+[
+48,
+{
+"0": "047",
+"2": "Venusaurite",
+"5": "Magnolia Café (Given by Mahina)"
+}
+],
+[
+49,
+{
+"0": "048",
+"2": "Blue Orb",
+"5": "Crater Town Gym (Given by Véga after receiving the Darkinium Z from him in the Battleground)"
+}
+],
+[
+50,
+{
+"0": "049",
+"2": "Red Orb",
+"5": "Crater Town Gym (Given by Véga after receiving the Darkinium Z from him in the Battleground)"
+}
+]
+],
+"Z-Crystal": [
+[
+1,
+{
+"0": "No.",
+"1": "Name",
+"3": "Type",
+"4": "Location"
+}
+],
+[
+2,
+{
+"0": "001",
+"2": "Buginium Z",
+"5": "Reward for defeating Benjamin in the Battleground Post-game"
+}
+],
+[
+3,
+{
+"0": "002",
+"2": "Darkinium Z",
+"5": "Reward for defeating Véga in the Battleground Post-game"
+}
+],
+[
+4,
+{
+"0": "003",
+"2": "Dragonium Z",
+"5": "Magnolia Café (Given by Penny) Post-game"
+}
+],
+[
+5,
+{
+"0": "004",
+"2": "Electrium Z",
+"5": "Reward for defeating Galavan in the Battleground Post-game"
+}
+],
+[
+6,
+{
+"0": "005",
+"2": "Fairium Z",
+"5": "Magnolia Café (Given by Arabella) Post-game"
+}
+],
+[
+7,
+{
+"0": "006",
+"2": "Fightinium Z",
+"5": "Reward for defeating Big Mo in the Battleground Post-game"
+}
+],
+[
+8,
+{
+"0": "007",
+"2": "Firium Z",
+"5": "Magnolia Café (Given by Alford) Post-game"
+}
+],
+[
+9,
+{
+"0": "008",
+"2": "Flyinium Z",
+"5": "Reward for defeating Alice in the Battleground Post-game"
+}
+],
+[
+10,
+{
+"0": "009",
+"2": "Ghostium Z",
+"5": "Magnolia Café (Given by Elias) Post-game"
+}
+],
+[
+11,
+{
+"0": "010",
+"2": "Grassium Z",
+"5": "Reward for defeating Mirskle in the Battleground Post-game"
+}
+],
+[
+12,
+{
+"0": "011",
+"2": "Groundium Z",
+"5": "Magnolia Café (Given by Moleman) Post-game"
+}
+],
+[
+13,
+{
+"0": "012",
+"2": "Icium Z",
+"5": "Reward for completing the “Home for a Hobo” mission"
+}
+],
+[
+14,
+{
+"0": "013",
+"2": "Normalium Z",
+"5": "Reward for defeating Mel in the Battleground Post-game"
+}
+],
+[
+15,
+{
+"0": "014",
+"2": "Poisonium Z",
+"5": "Crystal Peak (After solving the Braille tablet) Post-game"
+}
+],
+[
+16,
+{
+"0": "015",
+"2": "Psychium Z",
+"5": "Reward for completing the “Tomb Raider” mission Post-game"
+}
+],
+[
+17,
+{
+"0": "016",
+"2": "Rockium Z",
+"5": "Victory Road (Hidden item in the ice puzzle room)"
+}
+],
+[
+18,
+{
+"0": "017",
+"2": "Steelium Z",
+"5": "Reward for defeating Galavan in the Battleground Post-game"
+}
+],
+[
+19,
+{
+"0": "018",
+"2": "Waterium Z",
+"5": "Reward for defeating Tessy in the Battleground Post-game"
+}
+],
+[
+20,
+{
+"0": "019",
+"2": "Aloraichium Z",
+"5": "Crystal Peak (Hidden item underneath the blue crystals on 1F (near the exit to Cube Corp.) Post-game"
+}
+],
+[
+21,
+{
+"0": "020",
+"2": "Decidium Z",
+"5": "Reward for defeating Zeph in Shadow Base Post-game"
+}
+],
+[
+22,
+{
+"0": "021",
+"2": "Eevium Z",
+"5": "Blizzard City (Given by a girl in the Mart after showing her an Eeveelution) Post-game"
+}
+],
+[
+23,
+{
+"0": "022",
+"2": "Incinium Z",
+"5": "Currently Unavailable"
+}
+],
+[
+24,
+{
+"0": "023",
+"2": "Kommonium Z",
+"5": "Victory Road (After solving the Braille tablet) Post-game"
+}
+],
+[
+25,
+{
+"0": "024",
+"2": "Lunalium Z",
+"5": "Valley Cave (After solving the Braille tablet)"
+}
+],
+[
+26,
+{
+"0": "025",
+"2": "Lycanium Z",
+"5": "Reward for completing the “Lost Hanky” mission Post-game"
+}
+],
+[
+27,
+{
+"0": "026",
+"2": "Marshadium Z",
+"5": "Ruins of Void (After solving the Braille tablet) Post-game"
+}
+],
+[
+28,
+{
+"0": "027",
+"2": "Mewnium Z",
+"5": "Reward for completing the “Darwin was Right” mission Post-game"
+}
+],
+[
+29,
+{
+"0": "028",
+"2": "Mimikium Z",
+"5": "Reward for defeating the Devil Duo in Frost Mountain Post-game"
+}
+],
+[
+30,
+{
+"0": "029",
+"2": "Pikanium Z",
+"5": "Thundercap Mountain (After solving the Braille tablet)"
+}
+],
+[
+31,
+{
+"0": "030",
+"2": "Pikashunium Z",
+"5": "Magnolia Café (Given by Red as a Pikachu's held item by doing a trade with him) Post-game"
+}
+],
+[
+32,
+{
+"0": "031",
+"2": "Primarium Z",
+"5": "Ruins of Void (Where you fought Aklove to rescue your mom) Post-game"
+}
+],
+[
+33,
+{
+"0": "032",
+"2": "Snorlium Z",
+"5": "Redwood Forest (Given by a guy there after catching a Snorlax) Post-game"
+}
+],
+[
+34,
+{
+"0": "033",
+"2": "Solganium Z",
+"5": "Frost Mountain (After solving the Braille tablet)"
+}
+],
+[
+35,
+{
+"0": "034",
+"2": "Tapunium Z",
+"5": "South of Fallshore City (By showing a Tapu to a swimmer) Post-game"
+}
+],
+[
+36,
+{
+"0": "035",
+"2": "Ultranecrozium Z",
+"5": "Reward for completing the “You Are My Only” mission"
+}
+]
+],
+"Gift & Static Encounters": [
+[
+1,
+{
+"0": "Static Encounters + Gift Pokémon"
+}
+],
+[
+3,
+{
+"0": "Method",
+"1": "Location",
+"3": "Possible Pokémon",
+"7": "Requirement"
+}
+],
+[
+4,
+{
+"0": "Gift",
+"2": "Frozen Heights (Rival's House) Post-game",
+"6": "One of the Borrius Starters",
+"7": "Beat the League"
+}
+],
+[
+5,
+{
+"0": "Static",
+"2": "Shadow Base Post-game",
+"6": "One of the Borrius Starters",
+"7": "Beat the League"
+}
+],
+[
+6,
+{
+"0": "Gift",
+"2": "Bellin Town",
+"6": "Random",
+"7": "Return Prof. Log's package"
+}
+],
+[
+7,
+{
+"0": "Gift",
+"2": "Route 2",
+"4": "Litleo",
+"7": "Defeat all Trainers on the Challenge Road"
+}
+],
+[
+8,
+{
+"0": "Static",
+"2": "Route 2",
+"4": "Binacle",
+"7": "Daily"
+}
+],
+[
+9,
+{
+"0": "Static",
+"2": "Route 3 (Beach)",
+"4": "Sandygast (Specific days)",
+"7": "Monday/Tuesday"
+}
+],
+[
+10,
+{
+"0": "Gift",
+"2": "Route 5",
+"6": "Unova Starters",
+"7": "Number of Badges"
+}
+],
+[
+11,
+{
+"0": "Static",
+"2": "Crater Town (Behind a bookshelf in the PC)",
+"4": "Clefairy (Daily)",
+"7": "None"
+}
+],
+[
+12,
+{
+"0": "Static",
+"2": "KBT Expressway (Behind any collapsed doors)",
+"4": "Carbink",
+"7": "ADM"
+}
+],
+[
+13,
+{
+"0": "Static",
+"2": "Blizzard City (Frozen Forest)",
+"4": "Crabominable (Weekly)",
+"7": "Thursday"
+}
+],
+[
+14,
+{
+"0": "Static",
+"2": "Blizzard City (Frozen Forest)",
+"4": "Crabominable",
+"7": "Do the Nine Tails of Snow mission"
+}
+],
+[
+15,
+{
+"0": "Mission Reward",
+"2": "Blizzard City",
+"4": "Alolan Vulpix Egg",
+"7": "Complete the Nine Tails of Snow mission"
+}
+],
+[
+16,
+{
+"0": "Gift",
+"2": "Fallshore City",
+"4": "Togepi Egg",
+"7": "None"
+}
+],
+[
+17,
+{
+"0": "Static",
+"2": "Fallshore City (Gym)",
+"4": "Lombre (Daily)",
+"7": "None"
+}
+],
+[
+18,
+{
+"0": "Mission Reward",
+"2": "Fallshore City (Mission HQ) Post-game",
+"4": "Shiny Gigantamax Garbodor",
+"7": "Complete The Trash-Man mission"
+}
+],
+[
+19,
+{
+"0": "Mission Reward",
+"2": "Fallshore City (Mission HQ) Post-game",
+"4": "Gigantamax Butterfree",
+"7": "Complete the Bye-Bye, Butterfree mission"
+}
+],
+[
+20,
+{
+"0": "Static",
+"2": "Lost Tunnel",
+"6": "Wild Encounters",
+"7": "Do the Island Saviour mission"
+}
+],
+[
+21,
+{
+"0": "Mission Reward",
+"2": "Epidimy Town (Pokémon Center)",
+"4": "Elekid Egg",
+"7": "Complete The Rogue Electivire mission"
+}
+],
+[
+22,
+{
+"0": "Gift",
+"2": "Dehara City",
+"6": "Sinnoh Starters",
+"7": "Number of Badges"
+}
+],
+[
+23,
+{
+"0": "Mission Reward",
+"2": "Dehara City",
+"4": "Flying Pikachu",
+"7": "Complete the A Life of No Regrets mission"
+}
+],
+[
+24,
+{
+"0": "Static",
+"2": "Dehara City (Beach)",
+"4": "Sandygast (Specific days)",
+"7": "Sunday/Wednesday"
+}
+],
+[
+25,
+{
+"0": "Static",
+"2": "Dehara City (Gym)",
+"5": "Voltorb/Electrode (Daily)",
+"7": "None"
+}
+],
+[
+26,
+{
+"0": "Static",
+"2": "Great Desert",
+"5": "Rufflet/Vullaby (Weekly)",
+"7": "Monday/Thursday"
+}
+],
+[
+27,
+{
+"0": "Static",
+"2": "Great Desert",
+"4": "Maractus",
+"7": "Daily"
+}
+],
+[
+28,
+{
+"0": "Mission Reward",
+"2": "Gurun Town Post-game",
+"4": "Larvesta Egg",
+"7": "Complete the Treasure Hunter mission"
+}
+],
+[
+29,
+{
+"0": "Static",
+"2": "Gurun Town (Pokémon Center) Post-game",
+"4": "Spiritomb",
+"7": "Odd Keystone"
+}
+],
+[
+30,
+{
+"0": "Static",
+"2": "Vivill Woods",
+"4": "Paras (Daily)",
+"7": "None"
+}
+],
+[
+31,
+{
+"0": "Static",
+"2": "Vivill Woods",
+"5": "Foongus/Morelull (Daily)",
+"7": "None"
+}
+],
+[
+32,
+{
+"0": "Static",
+"2": "Route 16",
+"4": "Kecleon (Daily)",
+"7": "Devon Scope"
+}
+],
+[
+33,
+{
+"0": "Static",
+"2": "Antisis City",
+"5": "Trubbish/Garbodor",
+"7": "None"
+}
+],
+[
+34,
+{
+"0": "Mission Reward",
+"2": "Antisis City (Black Player HQ)",
+"4": "Alolan Grimer Egg",
+"7": "Complete the Supply and Demand mission"
+}
+],
+[
+35,
+{
+"0": "Static",
+"2": "Route 17",
+"4": "Shellder (Daily)",
+"7": "None"
+}
+],
+[
+36,
+{
+"0": "Static",
+"2": "Route 17 (Underwater)",
+"4": "Sharpedo",
+"7": "Do the Shark Bait mission"
+}
+],
+[
+37,
+{
+"0": "Gift",
+"2": "Seaport City",
+"6": "Alola Starters",
+"7": "Number of Badges"
+}
+],
+[
+38,
+{
+"0": "Gift",
+"2": "Seaport City (Breeder's School)",
+"4": "Spiky-Eared Pichu",
+"7": "Pichu"
+}
+],
+[
+39,
+{
+"0": "Mission Reward",
+"2": "Seaport City (Breeder's School)",
+"4": "Ditto",
+"7": "Complete the Armoured Magma mission"
+}
+],
+[
+40,
+{
+"0": "Static",
+"2": "Seaport City (Warehouse)",
+"4": "Mimikyu (Daily)",
+"7": "Do the Home for a Hobo mission"
+}
+],
+[
+41,
+{
+"0": "Gift",
+"2": "Seaport City (Port) Post-game",
+"4": "Castform",
+"7": "Find and rescue all the Clowns"
+}
+],
+[
+42,
+{
+"0": "Mission Reward",
+"2": "Polder Town",
+"4": "Feebas",
+"7": "Complete the Fisher Master mission"
+}
+],
+[
+43,
+{
+"0": "Mission Reward",
+"2": "Polder Town",
+"4": "Rotom",
+"7": "Complete the Too Much TV mission"
+}
+],
+[
+44,
+{
+"0": "Static",
+"2": "Cootes Bog",
+"4": "Feraligatr",
+"7": "Complete the Protector of the Swamp mission"
+}
+],
+[
+45,
+{
+"0": "Mission Reward",
+"2": "Magnolia Town",
+"4": "Shiny Vivillon",
+"7": "Complete the Butterfly Effect mission"
+}
+],
+[
+46,
+{
+"0": "Mission Reward",
+"2": "Redwood Village",
+"4": "Shiny Magikarp",
+"7": "Complete the Splishy Splash mission"
+}
+],
+[
+47,
+{
+"0": "Static",
+"2": "Redwood Forest Post-game",
+"4": "Snorlax",
+"7": "Beat the League"
+}
+],
+[
+48,
+{
+"0": "Static",
+"2": "Redwood Forest Post-game",
+"4": "Zoroark",
+"7": "Daily (After chasing the illusions)"
+}
+],
+[
+49,
+{
+"0": "Random Egg",
+"2": "Magnolia Café",
+"6": "Kanto Starters",
+"7": "Free egg one a day"
+}
+],
+[
+50,
+{
+"6": "Kalos Starters"
+}
+],
+[
+51,
+{
+"6": "Froakie Post-game"
+}
+],
+[
+52,
+{
+"6": "Other",
+"7": "Buy for 50.000₽ - 100.000₽ per Egg"
+}
+]
+],
+"In-game trades & Game Corner": [
+[
+1,
+{
+"0": "NPC Trades"
+}
+],
+[
+3,
+{
+"0": "Location"
+}
+],
+[
+4,
+{
+"0": "Dresco Town",
+"5": "Blizzard City",
+"10": "Epidimy Town",
+"15": "Tarmigan Town",
+"20": "Vivill Town",
+"25": "Redwood Village"
+}
+],
+[
+5,
+{
+"0": "Send",
+"2": "Get",
+"5": "Send",
+"7": "Get",
+"10": "Send",
+"12": "Get",
+"15": "Send",
+"17": "Get",
+"20": "Send",
+"22": "Get",
+"25": "Send",
+"27": "Get"
+}
+],
+[
+6,
+{
+"0": "Alolan Sandshrew",
+"2": "Ducklett",
+"5": "Onix",
+"7": "Electrode",
+"10": "Lickitung",
+"12": "Hitmontop",
+"15": "Manectric",
+"17": "Pachirisu",
+"20": "Shiinotic",
+"22": "Amoongus",
+"25": "Zweilous",
+"27": "Lampent"
+}
+],
+[
+7,
+{
+"20": "Amoongus",
+"22": "Shiinotic"
+}
+],
+[
+8,
+{
+"0": "Dehara Game Corner"
+}
+],
+[
+10,
+{
+"0": "Coins"
+}
+],
+[
+11,
+{
+"0": "500.0",
+"5": "1000.0",
+"10": "1500.0",
+"15": "3000.0",
+"20": "5000.0",
+"25": "9999.0"
+}
+],
+[
+12,
+{
+"0": "Emolga",
+"5": "Hawlucha",
+"10": "Eevee",
+"15": "Klefki",
+"20": "Axew",
+"25": "Porygon"
+}
+],
+[
+14,
+{
+"0": "Magnolia Café Trades"
+}
+]
+]
+}

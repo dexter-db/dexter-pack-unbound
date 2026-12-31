@@ -27,3 +27,17 @@ What the build uses them for:
 
 The engine sources (Skeli789's Dynamic Pokémon Expansion and Complete Fire Red Upgrade) are not copied
 here: `scripts/fetch_sources.sh` downloads them at pinned commits into `.sources/`, which git ignores.
+
+## Location Guide
+
+`location-guide/tabs.json` holds five tabs of the Pokémon Unbound community's Location Guide, a Google Sheet at
+<https://docs.google.com/spreadsheets/d/1PyGm-yrit5Ow6cns2tBA9VEMwLVMzn3YhDRipABjLUM>: `TM & HM`, `Megastone`,
+`Z-Crystal`, `Gift & Static Encounters` and `In-game trades & Game Corner`. Read on 2026-12-30, cell by cell (row
+number, then column → text), wording unchanged; pictures and the other tabs are not copied.
+
+The sheet states no licence and does not name its authors. It is © them, used here with credit and without any
+claim to it. **If it is yours and you want it removed, or want to be named, open an issue at
+<https://github.com/dexter-db/dexter-pack-unbound/issues>.**
+
+The build turns it into the pack's `npcs.json` (the NPC section of `scripts/build_pack.py`) and prints every row it
+could not use.

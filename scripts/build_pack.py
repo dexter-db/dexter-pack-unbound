@@ -910,6 +910,85 @@ for m_id, who in sorted(learn.items()):
     for pid, bits in who.items(): by_bits[bits].append(row_of[pid])
     lfile[str(m_id)] = [x for bits, rs in sorted(by_bits.items()) for x in (bits, gap_runs(rs))]
 files = collections.OrderedDict()
+# ---- NPCs: where TMs, HMs, Mega Stones and Z-Crystals are, gift and static Pokémon, trades, the Game Corner.
+# From the community's Location Guide (sources/location-guide/tabs.json: five tabs of the sheet, cell by cell, row
+# number then {column: text}). Its wording is kept; a place is the text before the first bracket.
+GUIDE = json.load(open(os.path.join(ROOT, 'sources', 'location-guide', 'tabs.json'), encoding='utf-8'))
+ITEM_N = {nk(x['n']): x['i'] for x in (items_file or {'list': []})['list']}
+def guide_item(name):
+    """An item the guide places. One the engine's constants didn't give the pack (the Z-Crystals) is taken from Dexter by name."""
+    k = nk(name)
+    if k not in ITEM_N and items_file:
+        r = next((x for x in D_ITEMS['list'] if nk(x['n']) == k and x['g'] <= GEN and 'tm' not in x), None)
+        if r:
+            e = {kk: r[kk] for kk in ('i', 'n', 'c', 'x', 'f', 'e', 'l', 'fp', 'fe', 'g') if kk in r}
+            items_file['list'].append(e); items_file['list'].sort(key=lambda e: e['i']); items_file['cat'].setdefault(str(e['c']), D_ITEMS['cat'][str(e['c'])]); ITEM_N[k] = e['i']
+    return ITEM_N.get(k)
+POKE_N = {}
+for e in index: POKE_N.setdefault(nk(e['n']), e['i'])
+npcs, places = [], collections.OrderedDict()
+def npc(o): o['i'] = VG * 1000 + len(npcs) + 1; o['g'] = VG; npcs.append(o); return o
+def where(text):
+    """'Place (detail) Post-game' -> (place, detail, need)"""
+    text = text.replace('“', '"').replace('”', '"').strip()
+    m = re.match(r'^Storyline \((.+?) - (.+)\)$', text)
+    if m: return m.group(1), m.group(2), ''
+    m = re.match(r'^([^()]+?)\s*\((.*)\)\s*(Post-game)?$', text)
+    if m: return m.group(1), m.group(2), m.group(3) or ''
+    m = re.match(r'^(.+?)\s+(Post-game)$', text)
+    if m: return m.group(1), '', m.group(2)
+    return text, '', ''
+def found(item_id, text, label):
+    if text.startswith('Reward for defeating '):  # the guide says who and where in one phrase: kept whole, under one heading
+        places.setdefault('Trainer rewards', []).append([item_id, 0, 'Defeat ' + text[21:]]); return
+    if re.match(r'^(Use this Mystery Gift|Currently Unavailable|Either found)', text): pl, det, need = 'Elsewhere', text, ''
+    else: pl, det, need = where(text)
+    places.setdefault(pl, []).append([item_id, 0, ' · '.join(x for x in (det, need) if x)] if det or need else [item_id, 0])
+def last(c): return c[max(c, key=int)]
+hm_rows = False
+for r, c in GUIDE['TM & HM'][1:]:
+    if c.get('0') == 'No.': hm_rows = True; continue
+    label = ('HM' if hm_rows else 'TM') + ('%02d' % int(c['0']))
+    iid = guide_item(label)
+    if iid: found(iid, last(c), label)
+    else: note('Location Guide rows with no match in the pack (left out)', label)
+for tab in ('Megastone', 'Z-Crystal'):
+    for r, c in GUIDE[tab][1:]:
+        iid = guide_item(c.get('2', ''))
+        if iid: found(iid, last(c), c['2'])
+        else: note('Location Guide rows with no match in the pack (left out)', c.get('2', '?'))
+for pl, its in places.items(): npc({'k': 'f', 'pl': pl, 'it': its})
+STARTERS = {'Kanto Starters': 'Bulbasaur/Charmander/Squirtle', 'Sinnoh Starters': 'Turtwig/Chimchar/Piplup', 'Unova Starters': 'Snivy/Tepig/Oshawott',
+            'Kalos Starters': 'Chespin/Fennekin/Froakie', 'Alola Starters': 'Rowlet/Litten/Popplio'}
+def mons(text):
+    """'Voltorb/Electrode (Daily)' -> ids, note; None when a name isn't a Pokémon of the pack"""
+    m = re.match(r'^(.*?)\s*(?:\((.*)\))?$', text); names, extra = m.group(1), m.group(2) or ''
+    egg = names.endswith(' Egg'); names = names[:-4] if egg else names
+    shiny = names.startswith('Shiny '); names = names[6:] if shiny else names
+    names = STARTERS.get(names, names)
+    ids = [POKE_N.get(nk(x)) for x in names.split('/')]
+    return (None if None in ids else ids), ' · '.join(x for x in ('Shiny' if shiny else '', extra) if x), egg
+for r, c in GUIDE['Gift & Static Encounters'][2:]:
+    kind, text = c.get('0', ''), c.get('4') or c.get('5') or c.get('6') or ''
+    if not kind or '2' not in c: continue
+    ids, extra, egg = mons(text)
+    if not ids: note('Location Guide rows with no match in the pack (left out)', f'{kind}: {text} ({c["2"]})'); continue
+    pl, det, need = where(c['2']); req = c.get('7', ''); req = '' if req in ('None', '') else req
+    npc({'k': 'g', 'pl': pl, **({'sp': det} if det else {}), 'p': ids, **({'egg': 1} if egg else {}),
+         **({'need': ' · '.join(x for x in (need, req) if x)} if need or req else {}),
+         **({'note': ' · '.join(x for x in ({'Static': 'Static encounter', 'Mission Reward': 'Mission reward'}.get(kind, ''), extra) if x)} if kind != 'Gift' or extra else {})})
+T = {r: c for r, c in GUIDE['In-game trades & Game Corner']}
+for col, pl in T[4].items():
+    for r in (6, 7):
+        send, get = T.get(r, {}).get(col), T.get(r, {}).get(str(int(col) + 2))
+        if not send: continue
+        a, b = (POKE_N.get(nk(x)) or POKE_N.get(nk(x) + 's') for x in (send, get))  # the sheet writes "Amoongus"
+        if a and b: npc({'k': 'x', 'pl': pl, 'p': [b], 'w': [a]})
+        else: note('Location Guide rows with no match in the pack (left out)', f'Trade: {send} for {get} ({pl})')
+for col, price in T[11].items():
+    p = POKE_N.get(nk(T[12][col]))
+    if p: npc({'k': 'g', 'pl': 'Dehara City', 'sp': 'Game Corner', 'p': [p], '$': int(float(price)), 'cur': 'Coins'})
+files['npcs.json'] = npcs
 files['index.json'] = index
 files['meta.json'] = meta
 files['moves.json'] = moves_out
@@ -929,6 +1008,9 @@ CREDITS = [
     {'what': 'Species data: base stats, types, abilities, learnsets, TM and tutor compatibility, egg moves, evolutions',
      'who': 'Skeli789 and contributors, Dynamic Pokémon Expansion (branch Unbound)', 'url': f'https://github.com/Skeli789/Dynamic-Pokemon-Expansion/tree/{sha(DPE)}',
      'terms': 'WTFPL'},
+    {'what': 'Where TMs, HMs, Mega Stones and Z-Crystals are; gift and static Pokémon; trades; the Game Corner',
+     'who': 'The Pokémon Unbound community Location Guide', 'url': 'https://docs.google.com/spreadsheets/d/1PyGm-yrit5Ow6cns2tBA9VEMwLVMzn3YhDRipABjLUM',
+     'terms': 'No licence stated; © its authors. Five tabs copied 2026-12-30, used with credit, removed on request.'},
     {'what': 'Moves, abilities and their text; constants', 'who': 'Skeli789 and contributors, Complete Fire Red Upgrade',
      'url': f'https://github.com/Skeli789/Complete-Fire-Red-Upgrade/tree/{sha(CFRU)}', 'terms': 'No licence file; the README asks that it never be used commercially. Used with credit, non-commercially.'},
     {'what': 'Wild encounter table, tutor groups, per-species ability names', 'who': 'ydarissep, Unbound Pokédex',

@@ -32,7 +32,9 @@ Not in it, or not Unbound's own:
   Unbound's own moves do damage from power, type and category only ("Effects not modelled"), and its own
   abilities are left out unless they are renamed copies of official ones. Catching follows the engine's public
   capture routine with its public settings; wild double battles, raids and the Safari Zone are left out.
-- **No gifts, trades, static encounters, raids, trainers, shops or tutor locations.**
+- **NPCs are partial.** Where every TM, HM, Mega Stone and Z-Crystal is, gift and static Pokémon, trades and the
+  Game Corner are in, from the community Location Guide. Shops, tutor locations, other item givers, raids and
+  trainers are not.
 - **43 encounter tables are left out** because the source could not name their maps.
 - **Items are names and official descriptions only.** The published sources have no item table, so
   prices are absent, descriptions are the official games', and Unbound-only items are missing.
@@ -70,6 +72,7 @@ it together with the pack.
 | `scripts/build_pack.py` | sources → `dist/unbound.dexpack` |
 | `scripts/check_pack.py` | checks any `.dexpack`; not specific to this pack |
 | `sources/ydarissep/` | three hand-kept tables copied from the community Pokédex ([sources/README.md](sources/README.md)) |
+| `sources/location-guide/` | five tabs of the community Location Guide, for the NPC pages ([sources/README.md](sources/README.md)) |
 | `ids.json` | ids of custom moves, abilities, Pokémon and items |
 | `docs/FORMAT.md` | the pack format, file by file |
 
